@@ -6,4 +6,7 @@
 
 
 <script> 
-// 读取 URL 里面的 SN 参数 const urlParams = new URLSearchParams(window.location.search); const snCode = urlParams.get('sn'); // SN 展示逻辑 if (snCode && snCode.trim() !== "") { document.getElementById("sn-display").innerText = snCode.trim(); } else { document.getElementById("sn-display").innerText = "No valid serial number detected. Please access via QR code."; } </script> </body> </html>
+// 读取 URL 里面的 SN 参数 
+  const urlParams = new URLSearchParams(window.location.search); const snCode = urlParams.get('sn'); 
+  // SN 展示逻辑 
+  if (snCode && snCode.trim() !== "") { document.getElementById("sn-display").innerText = snCode.trim(); } else { document.getElementById("sn-display").innerText = "No valid serial number detected. Please access via QR code."; } </script> </body> </html>
