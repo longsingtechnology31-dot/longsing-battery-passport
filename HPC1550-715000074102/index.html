@@ -1,8 +1,181 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>EU Battery Passport | Rechargeable Lithium-ion Battery (Hybrid Pulse Capacitor)</title> <style> body{font-family:Arial,sans-serif;max-width:900px;margin:30px auto;padding:20px;line-height:1.7;color:#222;} h1{color:#224477;font-size:23px;text-align:center;} h2{border-bottom:2px solid #224477;padding-bottom:8px;color:#224477;margin-top:40px;font-size:19px;} table{width:100%;border-collapse:collapse;margin:15px 0;} td{border:1px solid #ccc;padding:12px;vertical-align:top;} .left{width:35%;background:#f7f9fc;font-weight:bold;} a{color:#0055bb;} </style> </head> <body> <h1>EU BATTERY PASSPORT (REGULATION (EU) 2023/1542)</h1> <p><strong>Unique Traceability Number (SN):</strong> <span id="sn-display">Loading...</span></p> <h2>1. BASIC INFORMATION (ANNEX VI PART C)</h2> <table> <tr> <td class="left">Manufacturer Information (Art.38 §7)</td> <td>LONG SING TECHNOLOGY GROUP (HONG KONG) LIMITED, LONGSING ENERGY, Room 809, 8 floor, Data Technology Hub, 5 Chun Cheong Street, Tseung Kwan O, Hong Kong. Contact Person: Rachel Huang. Website: www.longsingtechnology.com, Email: info@longsingtechnology.com</td> </tr> <tr> <td class="left">EU Importer Information</td> <td>B810 S.p.A., Via Lazzaretti 2/1, 42122 Reggio Emilia (RE), Italy. Contact Person: Natalia Cebotari. Tel: +39 0522 510261. Email: natalia.cebotari@b810group.it</td> </tr> <tr> <td class="left">Battery Category &amp; Traceability</td> <td>Battery Type: HPC1550-715000074102 4.0V/450mAh, Batch/SN: <!-- TODO[1] 待填:实际批次号 -->{2027/01}, Battery Category: Rechargeable Lithium-ion Battery (secondary), Hybrid Pulse Capacitor (HPC)</td> </tr> <tr> <td class="left">Place of Manufacture</td> <td>City of Zhuhai, P.R.China</td> </tr> <tr> <td class="left">Date of Manufacture</td> <td><!-- TODO[2] 待填:实际生产年月 -->{2027/01} </td> </tr> <tr> <td class="left">Net Weight</td> <td>0.02 kg (20.0 &#177; 0.2 g, per HPC1550 specification)</td> </tr> <tr> <td class="left">Nominal Voltage &amp; Capacity</td> <td>4.0 V / 0.45 Ah (1.8 Wh)</td> </tr> <tr> <td class="left">Chemistry System</td> <td>Rechargeable Lithium-ion, Hybrid Pulse Capacitor (HPC); charge voltage 4.1 V, end of discharge 2.5 V</td> </tr> <tr> <td class="left">Hazardous Substance Statement</td> <td>No mercury, no cadmium, no lead. Contains organic electrolyte; refer to the MSDS for full hazard identification.</td> </tr> <tr> <td class="left">Suitable Extinguishing Agent</td> <td>Dry powder, CO2 or sand; water spray may be used to cool the battery casing. Do not expose cells or batteries to heat, fire or direct sunlight.</td> </tr> <tr> <td class="left">Critical Raw Materials </td> <td>Lithium. Lithium is listed as an EU Critical Raw Material; supply chain traceability is maintained.</td> </tr> <tr> <td class="left">Carbon Footprint Declaration (Art.7)</td> <td>Not applicable. With a capacity of 0.0018 kWh (1.8 Wh), this battery is below the 2 kWh threshold and is neither an electric vehicle battery nor an LMT battery; the carbon footprint declaration obligation under Article 7 of Regulation (EU) 2023/1542 therefore does not apply.</td> </tr> <tr> <td class="left">Recycled Content Statement (Art.8)</td> <td>Not applicable. The recycled-content documentation obligation under Article 8 applies to EV, SLI and rechargeable industrial batteries above 2 kWh; this battery (0.0018 kWh) is outside that scope.</td> </tr> </table> <h2>2. EU DECLARATION OF CONFORMITY</h2> <p><!-- TODO[4] 待填:核对实际上传的 PDF 文件名 --><a href="EU DECLARATION OF CONFORMITY-HPC1550.pdf" target="_blank">Download EU DoC PDF</a></p> <h2>3. TECHNICAL AND SAFETY INFORMATION MSDS</h2> <p><!-- TODO[5] 待填:核对实际上传的 PDF 文件名 --><a href="MSDS-HPC1550.pdf" target="_blank">Download Material Safety Data Sheet</a></p> <h2>4. INFORMATION FOR BATTERY DISPOSAL (Art.74)</h2> <p>Disposal symbol on labelling, waste battery take-back scheme complied with EU EPR regulation. Do not dispose of in household waste.</p> <p><!-- TODO[6] 待填:核对实际上传的 PDF 文件名 --><a href="INFORMATION FOR BATTERY DISPOSAL-HPC1550.pdf" target="_blank">Download Information For Battery Disposal</a></p> <h2>5. SUPPLY CHAIN DUE DILIGENCE (Art.52)</h2> <p>Lithium supply chain traceability, responsible sourcing statement.</p> <p><!-- TODO[7] 待填:核对实际上传的 PDF 文件名 --><a href="SUPPLY CHAIN DUE DILIGENCE-HPC1550.pdf" target="_blank">Download Supply Chain Due Diligence</a></p> <script> 
-// 读取 URL 里面的 SN 参数 
-const urlParams = new URLSearchParams(window.location.search); const snCode = urlParams.get('sn'); 
-// SN 展示逻辑 
-if (snCode && snCode.trim() !== "") { document.getElementById("sn-display").innerText = snCode.trim(); } else { document.getElementById("sn-display").innerText = "No valid serial number detected. Please access via QR code."; } 
-</script> 
-</body> 
+<!DOCTYPE html>
+<!--
+  index-HPC1550-双语版.html
+  基于 index-HPC1550.html 生成，新增意大利语 / 英语切换。
+  切换方式：页面右上角按钮；也支持 URL 参数 ?lang=it / ?lang=en；选择会保存在浏览器本地。
+  附件（方案B：按语言切换 PDF，需上传英文版 + 意大利语版共 8 个文件）：
+    EN: ..._EN.pdf    IT: ..._IT.pdf
+    1) EU DECLARATION OF CONFORMITY-HPC1550_EN / _IT.pdf
+    2) MSDS-HPC1550_EN / _IT.pdf
+    3) INFORMATION FOR BATTERY DISPOSAL-HPC1550_EN / _IT.pdf
+    4) SUPPLY CHAIN DUE DILIGENCE-HPC1550_EN / _IT.pdf
+  待填项（沿用原代码标记，请在正式上传前核实）：
+    TODO[1] 实际批次号 / Lotto reale
+    TODO[2] 实际生产年月 / Data di produzione reale
+    TODO[4~7] 请核对上面 4 组 PDF 的实际文件名与语言后缀
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EU Battery Passport | Rechargeable Lithium-ion Battery (Hybrid Pulse Capacitor)</title>
+<style>
+  body{font-family:Arial,sans-serif;max-width:900px;margin:30px auto;padding:20px;line-height:1.7;color:#222;}
+  h1{color:#224477;font-size:23px;text-align:center;}
+  h2{border-bottom:2px solid #224477;padding-bottom:8px;color:#224477;margin-top:40px;font-size:19px;}
+  table{width:100%;border-collapse:collapse;margin:15px 0;}
+  td{border:1px solid #ccc;padding:12px;vertical-align:top;}
+  .left{width:35%;background:#f7f9fc;font-weight:bold;}
+  a{color:#0055bb;}
+  /* 新增：语言切换器 */
+  .lang-switch{text-align:right;margin-bottom:12px;}
+  .lang-btn{border:1px solid #224477;background:#fff;color:#224477;padding:6px 16px;cursor:pointer;font-size:14px;margin-left:6px;border-radius:4px;}
+  .lang-btn.active{background:#224477;color:#fff;font-weight:bold;}
+  .lang-btn:hover{opacity:.85;}
+</style>
+</head>
+<body>
+
+<div class="lang-switch">
+  <button type="button" class="lang-btn active" data-lang="en" data-en="English" data-it="English">English</button>
+  <button type="button" class="lang-btn" data-lang="it" data-en="Italiano" data-it="Italiano">Italiano</button>
+</div>
+
+<h1 data-en="EU BATTERY PASSPORT (REGULATION (EU) 2023/1542)" data-it="PASSAPORTO BATTERIA UE (REGOLAMENTO (UE) 2023/1542)">EU BATTERY PASSPORT (REGULATION (EU) 2023/1542)</h1>
+
+<p><strong id="sn-label" data-en="Unique Traceability Number (SN):" data-it="Numero Unico di Tracciabilità (SN):">Unique Traceability Number (SN):</strong> <span id="sn-display">Loading...</span></p>
+
+<h2 data-en="1. BASIC INFORMATION (ANNEX VI PART C)" data-it="1. INFORMAZIONI DI BASE (ALLEGATO VI PARTE C)">1. BASIC INFORMATION (ANNEX VI PART C)</h2>
+<table>
+  <tr>
+    <td class="left" data-en="Manufacturer Information (Art.38 §7)" data-it="Informazioni sul Produttore (Art. 38 §7)">Manufacturer Information (Art.38 §7)</td>
+    <td><span data-en="LONG SING TECHNOLOGY GROUP (HONG KONG) LIMITED, LONGSING ENERGY, Room 809, 8 floor, Data Technology Hub, 5 Chun Cheong Street, Tseung Kwan O, Hong Kong. Contact Person: Rachel Huang. Website: www.longsingtechnology.com, Email: info@longsingtechnology.com" data-it="LONG SING TECHNOLOGY GROUP (HONG KONG) LIMITED, LONGSING ENERGY, Room 809, 8 Floor, Data Technology Hub, 5 Chun Cheong Street, Tseung Kwan O, Hong Kong. Persona di contatto: Rachel Huang. Sito web: www.longsingtechnology.com, E-mail: info@longsingtechnology.com">LONG SING TECHNOLOGY GROUP (HONG KONG) LIMITED, LONGSING ENERGY, Room 809, 8 floor, Data Technology Hub, 5 Chun Cheong Street, Tseung Kwan O, Hong Kong. Contact Person: Rachel Huang. Website: www.longsingtechnology.com, Email: info@longsingtechnology.com</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="EU Importer Information" data-it="Informazioni sull'Importatore UE">EU Importer Information</td>
+    <td><span data-en="B810 S.p.A., Via Lazzaretti 2/1, 42122 Reggio Emilia (RE), Italy. Contact Person: Natalia Cebotari. Tel: +39 0522 510261. Email: natalia.cebotari@b810group.it" data-it="B810 S.p.A., Via Lazzaretti 2/1, 42122 Reggio Emilia (RE), Italia. Persona di contatto: Natalia Cebotari. Tel: +39 0522 510261. E-mail: natalia.cebotari@b810group.it">B810 S.p.A., Via Lazzaretti 2/1, 42122 Reggio Emilia (RE), Italy. Contact Person: Natalia Cebotari. Tel: +39 0522 510261. Email: natalia.cebotari@b810group.it</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="Battery Category &amp; Traceability" data-it="Categoria della Batteria e Tracciabilità">Battery Category &amp; Traceability</td>
+    <td><!-- TODO[1] 待填:实际批次号 --><span data-en="Battery Type: HPC1550-715000074102 4.0V/450mAh, Batch/SN: {2027/01}, Battery Category: Rechargeable Lithium-ion Battery (secondary), Hybrid Pulse Capacitor (HPC)" data-it="Tipo di batteria: HPC1550-715000074102 4.0V/450mAh, Lotto/SN: {2027/01}, Categoria della batteria: Batteria agli ioni di litio ricaricabile (secondaria), Condensatore a Impulsi Ibridi (HPC)">Battery Type: HPC1550-715000074102 4.0V/450mAh, Batch/SN: {2027/01}, Battery Category: Rechargeable Lithium-ion Battery (secondary), Hybrid Pulse Capacitor (HPC)</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="Place of Manufacture" data-it="Luogo di Produzione">Place of Manufacture</td>
+    <td><span data-en="City of Zhuhai, P.R.China" data-it="Città di Zhuhai, RPC (Repubblica Popolare Cinese)">City of Zhuhai, P.R.China</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="Date of Manufacture" data-it="Data di Produzione">Date of Manufacture</td>
+    <td><!-- TODO[2] 待填:实际生产年月 --><span data-en="{2027/01}" data-it="{2027/01}">{2027/01}</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="Net Weight" data-it="Peso Netto">Net Weight</td>
+    <td><span data-en="0.02 kg (20.0 &#177; 0.2 g, per HPC1550 specification)" data-it="0.02 kg (20.0 &#177; 0.2 g, secondo le specifiche HPC1550)">0.02 kg (20.0 &#177; 0.2 g, per HPC1550 specification)</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="Nominal Voltage &amp; Capacity" data-it="Tensione e Capacità Nominali">Nominal Voltage &amp; Capacity</td>
+    <td><span data-en="4.0 V / 0.45 Ah (1.8 Wh)" data-it="4.0 V / 0.45 Ah (1.8 Wh)">4.0 V / 0.45 Ah (1.8 Wh)</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="Chemistry System" data-it="Sistema Chimico">Chemistry System</td>
+    <td><span data-en="Rechargeable Lithium-ion, Hybrid Pulse Capacitor (HPC); charge voltage 4.1 V, end of discharge 2.5 V" data-it="Ioni di litio ricaricabili, Condensatore a Impulsi Ibridi (HPC); tensione di carica 4.1 V, fine scarica 2.5 V">Rechargeable Lithium-ion, Hybrid Pulse Capacitor (HPC); charge voltage 4.1 V, end of discharge 2.5 V</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="Hazardous Substance Statement" data-it="Dichiarazione sulle Sostanze Pericolose">Hazardous Substance Statement</td>
+    <td><span data-en="No mercury, no cadmium, no lead. Contains organic electrolyte; refer to the MSDS for full hazard identification." data-it="Assenza di mercurio, cadmio e piombo. Contiene elettrolita organico; consultare la MSDS per l'identificazione completa dei pericoli.">No mercury, no cadmium, no lead. Contains organic electrolyte; refer to the MSDS for full hazard identification.</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="Suitable Extinguishing Agent" data-it="Agente Estinguente Adatto">Suitable Extinguishing Agent</td>
+    <td><span data-en="Dry powder, CO2 or sand; water spray may be used to cool the battery casing. Do not expose cells or batteries to heat, fire or direct sunlight." data-it="Polvere secca, CO2 o sabbia; è possibile usare acqua nebulizzata per raffreddare l'involucro della batteria. Non esporre le celle o le batterie a calore, fuoco o luce solare diretta.">Dry powder, CO2 or sand; water spray may be used to cool the battery casing. Do not expose cells or batteries to heat, fire or direct sunlight.</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="Critical Raw Materials " data-it="Materie Prime Critiche">Critical Raw Materials </td>
+    <td><span data-en="Lithium. Lithium is listed as an EU Critical Raw Material; supply chain traceability is maintained." data-it="Litio. Il litio è incluso nell'elenco delle Materie Prime Critiche dell'UE; è garantita la tracciabilità della catena di approvvigionamento.">Lithium. Lithium is listed as an EU Critical Raw Material; supply chain traceability is maintained.</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="Carbon Footprint Declaration (Art.7)" data-it="Dichiarazione sull'Impronta di Carbonio (Art. 7)">Carbon Footprint Declaration (Art.7)</td>
+    <td><span data-en="Not applicable. With a capacity of 0.0018 kWh (1.8 Wh), this battery is below the 2 kWh threshold and is neither an electric vehicle battery nor an LMT battery; the carbon footprint declaration obligation under Article 7 of Regulation (EU) 2023/1542 therefore does not apply." data-it="Non applicabile. Con una capacità di 0.0018 kWh (1.8 Wh), la batteria è al di sotto della soglia di 2 kWh e non è né una batteria per veicoli elettrici né una batteria LMT; l'obbligo di dichiarazione dell'impronta di carbonio ai sensi dell'Articolo 7 del Regolamento (UE) 2023/1542 non si applica pertanto.">Not applicable. With a capacity of 0.0018 kWh (1.8 Wh), this battery is below the 2 kWh threshold and is neither an electric vehicle battery nor an LMT battery; the carbon footprint declaration obligation under Article 7 of Regulation (EU) 2023/1542 therefore does not apply.</span></td>
+  </tr>
+  <tr>
+    <td class="left" data-en="Recycled Content Statement (Art.8)" data-it="Dichiarazione sul Contenuto Riciclato (Art. 8)">Recycled Content Statement (Art.8)</td>
+    <td><span data-en="Not applicable. The recycled-content documentation obligation under Article 8 applies to EV, SLI and rechargeable industrial batteries above 2 kWh; this battery (0.0018 kWh) is outside that scope." data-it="Non applicabile. L'obbligo di documentazione sul contenuto riciclato ai sensi dell'Articolo 8 si applica alle batterie EV, SLI e industriali ricaricabili superiori a 2 kWh; la presente batteria (0.0018 kWh) esula da tale ambito.">Not applicable. The recycled-content documentation obligation under Article 8 applies to EV, SLI and rechargeable industrial batteries above 2 kWh; this battery (0.0018 kWh) is outside that scope.</span></td>
+  </tr>
+</table>
+
+<h2 data-en="2. EU DECLARATION OF CONFORMITY" data-it="2. DICHIARAZIONE UE DI CONFORMITÀ">2. EU DECLARATION OF CONFORMITY</h2>
+<p><!-- TODO[4] 待填:核对实际上传的 PDF 文件名 --><a href="EU DECLARATION OF CONFORMITY-HPC1550_EN.pdf" target="_blank" data-en-href="EU DECLARATION OF CONFORMITY-HPC1550_EN.pdf" data-it-href="EU DECLARATION OF CONFORMITY-HPC1550_IT.pdf" data-en="Download EU DoC PDF" data-it="Scarica la Dichiarazione UE di Conformità (PDF)">Download EU DoC PDF</a></p>
+
+<h2 data-en="3. TECHNICAL AND SAFETY INFORMATION MSDS" data-it="3. INFORMAZIONI TECNICHE E DI SICUREZZA - MSDS">3. TECHNICAL AND SAFETY INFORMATION MSDS</h2>
+<p><!-- TODO[5] 待填:核对实际上传的 PDF 文件名 --><a href="MSDS-HPC1550_EN.pdf" target="_blank" data-en-href="MSDS-HPC1550_EN.pdf" data-it-href="MSDS-HPC1550_IT.pdf" data-en="Download Material Safety Data Sheet" data-it="Scarica la Scheda di Sicurezza dei Materiali (MSDS)">Download Material Safety Data Sheet</a></p>
+
+<h2 data-en="4. INFORMATION FOR BATTERY DISPOSAL (Art.74)" data-it="4. INFORMAZIONI PER LO SMALTIMENTO DELLE BATTERIE (Art. 74)">4. INFORMATION FOR BATTERY DISPOSAL (Art.74)</h2>
+<p data-en="Disposal symbol on labelling, waste battery take-back scheme complied with EU EPR regulation. Do not dispose of in household waste." data-it="Simbolo di smaltimento riportato sull'etichetta; il sistema di ritiro delle batterie usate è conforme alla normativa UE sulla responsabilità estesa del produttore (EPR). Non smaltire nei rifiuti domestici.">Disposal symbol on labelling, waste battery take-back scheme complied with EU EPR regulation. Do not dispose of in household waste.</p>
+<p><!-- TODO[6] 待填:核对实际上传的 PDF 文件名 --><a href="INFORMATION FOR BATTERY DISPOSAL-HPC1550_EN.pdf" target="_blank" data-en-href="INFORMATION FOR BATTERY DISPOSAL-HPC1550_EN.pdf" data-it-href="INFORMATION FOR BATTERY DISPOSAL-HPC1550_IT.pdf" data-en="Download Information For Battery Disposal" data-it="Scarica le Informazioni per lo Smaltimento">Download Information For Battery Disposal</a></p>
+
+<h2 data-en="5. SUPPLY CHAIN DUE DILIGENCE (Art.52)" data-it="5. DOVUTA DILIGENZA NELLA CATENA DI FORNITURA (Art. 52)">5. SUPPLY CHAIN DUE DILIGENCE (Art.52)</h2>
+<p data-en="Lithium supply chain traceability, responsible sourcing statement." data-it="Tracciabilità della catena di approvvigionamento del litio; dichiarazione sull'approvvigionamento responsabile.">Lithium supply chain traceability, responsible sourcing statement.</p>
+<p><!-- TODO[7] 待填:核对实际上传的 PDF 文件名 --><a href="SUPPLY CHAIN DUE DILIGENCE-HPC1550_EN.pdf" target="_blank" data-en-href="SUPPLY CHAIN DUE DILIGENCE-HPC1550_EN.pdf" data-it-href="SUPPLY CHAIN DUE DILIGENCE-HPC1550_IT.pdf" data-en="Download Supply Chain Due Diligence" data-it="Scarica la Dichiarazione di Dovuta Diligenza">Download Supply Chain Due Diligence</a></p>
+
+<script>
+// 读取 URL 参数（SN 与语言共用）
+const urlParams = new URLSearchParams(window.location.search);
+const snCode = urlParams.get('sn');
+
+const LANG_KEY = 'hpc1550-lang';
+const TITLES = {
+  en: 'EU Battery Passport | Rechargeable Lithium-ion Battery (Hybrid Pulse Capacitor)',
+  it: 'Passaporto Batteria UE | Batteria agli ioni di litio ricaricabile (Condensatore a Impulsi Ibridi)'
+};
+const SN_EMPTY = {
+  en: 'No valid serial number detected. Please access via QR code.',
+  it: 'Nessun numero di serie valido rilevato. Accedere tramite codice QR.'
+};
+
+function applyLang(lang) {
+  lang = (lang === 'it') ? 'it' : 'en';
+  document.documentElement.lang = lang;
+  document.title = TITLES[lang];
+
+  // 切换所有带 data-en / data-it 的文本
+  const nodes = document.querySelectorAll('[data-en][data-it]');
+  for (let i = 0; i < nodes.length; i++) {
+    nodes[i].textContent = nodes[i].getAttribute(lang === 'it' ? 'data-it' : 'data-en');
+  }
+
+  // 切换附件链接（英文版 _EN.pdf / 意大利语版 _IT.pdf）
+  const links = document.querySelectorAll('[data-en-href][data-it-href]');
+  for (let k = 0; k < links.length; k++) {
+    links[k].setAttribute('href', links[k].getAttribute(lang === 'it' ? 'data-it-href' : 'data-en-href'));
+  }
+
+  // 切换按钮高亮
+  const buttons = document.querySelectorAll('.lang-btn');
+  for (let j = 0; j < buttons.length; j++) {
+    buttons[j].classList.toggle('active', buttons[j].getAttribute('data-lang') === lang);
+  }
+
+  // SN 展示逻辑（沿用原代码，提示语随语言变化）
+  const snDisplay = document.getElementById('sn-display');
+  if (snCode && snCode.trim() !== '') {
+    snDisplay.textContent = snCode.trim();
+  } else {
+    snDisplay.textContent = SN_EMPTY[lang];
+  }
+
+  try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+}
+
+// 初始语言：URL 参数 > 本地记忆 > 默认英语
+let savedLang = null;
+try { savedLang = localStorage.getItem(LANG_KEY); } catch (e) {}
+applyLang(urlParams.get('lang') || savedLang || 'en');
+
+// 按钮点击切换
+document.querySelectorAll('.lang-btn').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    applyLang(btn.getAttribute('data-lang'));
+  });
+});
+</script>
+
+</body>
 </html>
