@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!--
+  EU Battery Passport - 首页网页代码
+  型号: 18650-1S2P, 3.7V / 7Ah / 25.9Wh
+  品名: Rechargeable Lithium-ion Battery Pack (NCM, 1S2P)
+  电池类目: Rechargeable Lithium-ion Battery (secondary)
+  电池识别码: ZHRL186501S2P202701
+  进口商: Mc'Tronic S.r.l., C.so Milano 180, 28883 Gravellona Toce (VB), Italy
+  依据: MC_18650-1S2P_40x30mm_202701.pdf
+  待填: 二维码SN / 4个上传PDF文件名 / 官网目录
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EU Battery Passport | Rechargeable Lithium-ion Battery Pack (NCM)</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:900px;margin:30px auto;padding:20px;line-height:1.7;color:#222;}
+h1{color:#224477;font-size:23px;text-align:center;}
+h2{border-bottom:2px solid #224477;padding-bottom:8px;color:#224477;margin-top:40px;font-size:19px;}
+table{width:100%;border-collapse:collapse;margin:15px 0;}
+td{border:1px solid #ccc;padding:12px;vertical-align:top;}
+.left{width:35%;background:#f7f9fc;font-weight:bold;}
+a{color:#0055bb;}
+</style>
+</head>
+<body>
+<h1>EU BATTERY PASSPORT (REGULATION (EU) 2023/1542)</h1>
+
+<p><strong>Unique Traceability Number (SN):</strong> <span id="sn-display">Loading...</span></p>
+
+<h2>1. BASIC INFORMATION (ANNEX VI PART C)</h2>
+<table>
+<tr><td class="left">Manufacturer Information (Art.38 §7)</td><td>LONG SING TECHNOLOGY GROUP (HONG KONG) LIMITED, LONGSING ENERGY, Room 809, 8 floor, Data Technology Hub, 5 Chun Cheong Street, Tseung Kwan O, Hong Kong. Contact Person: Rachel Huang. Website: www.longsingtechnology.com, Email: info@longsingtechnology.com</td></tr>
+<tr><td class="left">Battery Category &amp; Traceability</td><td>Battery Type: 18650-1S2P 3.7V/7Ah (25.9Wh), Battery Identification Code: ZHRL186501S2P202701, Batch/SN: <!-- TODO[1] 待填:二维码实际SN -->{ZHRL186501S2P202701}, Battery Category: Rechargeable Lithium-ion Battery (secondary), NCM (LiNiMnCoO2) chemistry, 1S2P (two 18650 cells connected in parallel)</td></tr>
+<tr><td class="left">Importer Information</td><td>Mc'Tronic S.r.l., C.so Milano, 180, 28883 GRAVELLONA TOCE (VB), Italy. Website: www.mctronic.net, Email: info@mctronic.it</td></tr>
+<tr><td class="left">Place of Manufacture</td><td>City of Zhuhai, P.R.China</td></tr>
+<tr><td class="left">Date of Manufacture</td><td>2027/01</td></tr>
+<tr><td class="left">Net Weight</td><td>100 ± 5 g</td></tr>
+<tr><td class="left">Nominal Voltage &amp; Capacity</td><td>3.7 V / 7 Ah (25.9 Wh)</td></tr>
+<tr><td class="left">Chemistry System</td><td>Rechargeable Lithium-ion, NCM (lithium nickel manganese cobalt oxide) cathode; 1S2P configuration (two 18650 cells in parallel); contains organic electrolyte</td></tr>
+<tr><td class="left">Hazardous Substance Statement</td><td>No mercury, no cadmium, no lead. Contains NCM cathode materials, lithium compounds and organic electrolyte; refer to the MSDS for full hazard identification.</td></tr>
+<tr><td class="left">Suitable Extinguishing Agent</td><td>Dry powder, CO2 or dry sand; water spray may be used to cool the battery casing. Do not expose cells or batteries to heat, fire or direct sunlight.</td></tr>
+<tr><td class="left">Critical Raw Materials</td><td>Lithium, cobalt and nickel (all listed as EU Critical Raw Materials) are intentionally used in the NCM cathode; lithium, cobalt and nickel are regulated minerals under Annex X of Regulation (EU) 2023/1542. Supply chain traceability and due diligence are maintained.</td></tr>
+<tr><td class="left">Carbon Footprint Declaration (Art.7)</td><td>Not applicable. With a capacity of 0.0259 kWh (25.9 Wh), this battery is below the 2 kWh threshold and is neither an electric vehicle battery nor an LMT battery; the carbon footprint declaration obligation under Article 7 of Regulation (EU) 2023/1542 therefore does not apply.</td></tr>
+<tr><td class="left">Recycled Content Statement (Art.8)</td><td>Not applicable. The recycled-content documentation obligation under Article 8 applies to EV, SLI and rechargeable industrial batteries above 2 kWh; this battery (0.0259 kWh) is outside that scope.</td></tr>
+</table>
+<h2>2. EU DECLARATION OF CONFORMITY</h2>
+<p><!-- TODO[4] 待填:核对实际上传的 PDF 文件名 --><a href="doc.pdf" target="_blank">Download EU DoC PDF</a></p>
+<h2>3. TECHNICAL AND SAFETY INFORMATION MSDS</h2>
+<p><!-- TODO[5] 待填:核对实际上传的 PDF 文件名 --><a href="msds.pdf" target="_blank">Download Material Safety Data Sheet</a></p>
+<h2>4. INFORMATION FOR BATTERY DISPOSAL (Art.74)</h2>
+<p>Disposal symbol on labelling, waste battery take-back scheme complied with EU EPR regulation. Do not dispose of in household waste.</p>
+<p><!-- TODO[6] 待填:核对实际上传的 PDF 文件名 --><a href="/18650-1S2P/202701/INFORMATION FOR BATTERY DISPOSAL-18650-1S2P.pdf" target="_blank">Download Information For Battery Disposal</a></p>
+<h2>5. SUPPLY CHAIN DUE DILIGENCE (Art.52)</h2>
+<p>Lithium, cobalt and nickel supply chain traceability, responsible sourcing statement.</p>
+<p><!-- TODO[7] 待填:核对实际上传的 PDF 文件名 --><a href="/18650-1S2P/202701/SUPPLY CHAIN DUE DILIGENCE-18650-1S2P.pdf" target="_blank">Download Supply Chain Due Diligence</a></p>
+<script>
+// 读取 URL 里面的 SN 参数
+const urlParams = new URLSearchParams(window.location.search); const snCode = urlParams.get('sn');
+// SN 展示逻辑
+if (snCode && snCode.trim() !== "") { document.getElementById("sn-display").innerText = snCode.trim(); } else { document.getElementById("sn-display").innerText = "No valid serial number detected. Please access via QR code."; }
+</script>
+</body>
+</html>
